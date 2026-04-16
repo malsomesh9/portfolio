@@ -96,7 +96,7 @@ export default function NowPlaying() {
             </>
           ) : (
             <p className="font-mono text-[10px]" style={{ color: "var(--text-muted)" }}>
-              not playing
+              {data?.configured === false ? "spotify not connected" : "not playing"}
             </p>
           )}
         </div>

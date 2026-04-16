@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { ExternalLink, MapPin, Mail, Github, Twitter } from "lucide-react"
+import { ExternalLink, MapPin, Mail, Github, Twitter, Linkedin } from "lucide-react"
 // Résumé content is split across a few config modules — each maps 1:1 to a section below.
 import { siteConfig } from "@/config/siteConfig"
 import { skills } from "@/config/skills"
@@ -50,6 +50,14 @@ export default function Resume({ compact = false }: { compact?: boolean }) {
             >
               <Twitter size={10} /> {social.twitterHandle}
             </a>
+            <a
+              href={social.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1 text-[11px] text-[var(--text-muted)] hover:text-white transition-colors"
+            >
+              <Linkedin size={10} /> {social.linkedinHandle}
+            </a>
           </div>
         </div>
         {/* External resume (Notion / PDF) — edit siteConfig.resumeLink */}
@@ -65,7 +73,7 @@ export default function Resume({ compact = false }: { compact?: boolean }) {
           }}
         >
           <ExternalLink size={11} />
-          View on Notion
+          Request Resume
         </a>
       </div>
 

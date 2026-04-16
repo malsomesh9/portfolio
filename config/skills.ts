@@ -12,8 +12,8 @@
 export type Skills = Record<string, string[]>
 
 export const skills: Skills = {
-  "Languages":         ["TypeScript", "JavaScript", "Go", "Python", "SQL"],
-  "Frontend":          ["React", "Next.js", "TailwindCSS", "Framer Motion"],
-  "Backend":           ["Node.js", "FastAPI", "PostgreSQL", "Redis"],
-  "DevOps / Tooling":  ["Docker", "GitHub Actions", "AWS", "Vercel"],
+  "Languages":         ["Java", "JavaScript", "TypeScript", "Python", "HTML", "CSS"],
+  "Frontend":          ["React", "React Native", "Next.js", "Astro", "TailwindCSS"],
+  "Blockchain":        ["Bitcoin", "UTXO", "Mempool", "Consensus", "Web3", "Smart Contracts"],
+  "Tools":             ["Git", "GitHub", "VS Code", "Vercel"],
 }

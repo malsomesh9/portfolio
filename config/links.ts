@@ -16,9 +16,9 @@ export interface LinkItem {
 }
 
 export const links: LinkItem[] = [
-  { title: "The Zen of Erlang",      author: "Fred Hebert",     url: "https://ferd.ca/the-zen-of-erlang.html",                  tag: "systems" },
-  { title: "Fearless Concurrency",   author: "The Rust Book",   url: "https://doc.rust-lang.org/book/ch16-00-concurrency.html", tag: "rust" },
-  { title: "without.boats",          author: "withoutboats",    url: "https://without.boats",                                   tag: "rust" },
-  { title: "Meditations",            author: "Marcus Aurelius", url: "https://www.gutenberg.org/ebooks/2680",                   tag: "philosophy" },
+  { title: "Developer Guide",        author: "Bitcoin Core",    url: "https://developer.bitcoin.org/devguide/",                 tag: "bitcoin" },
+  { title: "Mastering Bitcoin",      author: "Andreas M. Antonopoulos", url: "https://github.com/bitcoinbook/bitcoinbook",       tag: "bitcoin" },
+  { title: "Summer of Bitcoin",      author: "Summer of Bitcoin", url: "https://www.summerofbitcoin.org/",                       tag: "oss" },
+  { title: "React Docs",             author: "React",           url: "https://react.dev/learn",                                 tag: "frontend" },
   { title: "Solana Program Library", author: "Solana Labs",     url: "https://spl.solana.com",                                  tag: "solana" },
 ]

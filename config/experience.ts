@@ -28,39 +28,34 @@ export interface ExperienceItem {
 
 export const experience: ExperienceItem[] = [
   {
-    company: "Acme Corp",
-    role: "Senior Software Engineer",
-    period: "Jan 2024 – Present",
-    description: "Short one-line summary of what you do here.",
-    tech: ["TypeScript", "React", "Node.js", "PostgreSQL"],
+    company: "Bitcoin Open Source",
+    role: "Open-Source Learner and Contributor",
+    period: "2026 – Present",
+    description: "Learning Bitcoin internals and looking for meaningful open-source collaboration.",
+    tech: ["Bitcoin", "UTXO", "Mempool", "Consensus", "Open Source"],
     achievements: [
-      "Led the migration of a critical service from X to Y with zero downtime.",
-      "Mentored three junior engineers through design reviews and pairing.",
-      "Shipped a feature that drove a measurable 12% improvement in activation.",
-    ],
-  },
-  {
-    company: "Globex",
-    role: "Software Engineer",
-    period: "Jun 2022 – Dec 2023",
-    description: "What you built here, in a sentence.",
-    tech: ["Go", "Kubernetes", "Redis"],
-    achievements: [
-      "Built and owned the internal deploy pipeline used by 40+ engineers.",
-      "Reduced p99 latency of the core API from 800ms to 110ms.",
+      "Currently studying Bitcoin fundamentals including UTXOs, mempool behavior, mining, and consensus.",
+      "Preparing for Summer of Bitcoin by reading source, breaking small examples, and documenting what I learn.",
+      "Looking to collaborate on Bitcoin and blockchain open-source projects where I can contribute and grow.",
     ],
     links: [
-      { type: "website", url: "https://example.com", label: "example.com" },
+      { type: "github", url: "https://github.com/malsomesh9", label: "github.com/malsomesh9" },
     ],
   },
   {
-    company: "Initech",
-    role: "Software Engineering Intern",
-    period: "Summer 2021",
-    description: "Your internship — one line.",
-    tech: ["Python", "AWS"],
+    company: "Personal Projects",
+    role: "Full-Stack Developer",
+    period: "2025 – Present",
+    description: "Building interview-prep, crypto, ecommerce, and interactive web projects.",
+    tech: ["TypeScript", "React", "Java", "Python", "JavaScript"],
     achievements: [
-      "Wrote an internal data pipeline tool still in use today.",
+      "Built PlacementPanic, an AI mock interview practice platform for CS students.",
+      "Created Dappazon, a blockchain ecommerce clone inspired by Amazon.",
+      "Built smaller browser projects such as CoinPulse and Drum Kit to sharpen frontend fundamentals.",
+    ],
+    links: [
+      { type: "github", url: "https://github.com/malsomesh9/PlacementPanic", label: "PlacementPanic" },
+      { type: "github", url: "https://github.com/malsomesh9/Dappazon", label: "Dappazon" },
     ],
   },
 ]
@@ -78,22 +73,21 @@ export interface ResumeExperienceItem {
 
 export const resumeExperience: ResumeExperienceItem[] = [
   {
-    company: "Acme Corp",
-    role: "Senior Software Engineer",
-    period: "Jan 2024 – Present",
+    company: "Bitcoin Open Source",
+    role: "Open-Source Learner and Contributor",
+    period: "2026 – Present",
     bullets: [
-      "Led the migration of a critical service from X to Y with zero downtime.",
-      "Mentored three junior engineers through design reviews and pairing.",
-      "Shipped a feature that drove a measurable 12% improvement in activation.",
+      "Learning Bitcoin fundamentals including UTXOs, mempool, mining, consensus, and source-level architecture.",
+      "Looking to collaborate on Bitcoin and blockchain open-source projects while preparing for Summer of Bitcoin.",
     ],
   },
   {
-    company: "Globex",
-    role: "Software Engineer",
-    period: "Jun 2022 – Dec 2023",
+    company: "Personal Projects",
+    role: "Full-Stack Developer",
+    period: "2025 – Present",
     bullets: [
-      "Built and owned the internal deploy pipeline used by 40+ engineers.",
-      "Reduced p99 latency of the core API from 800ms to 110ms.",
+      "Built AI interview-prep, crypto dashboard, blockchain ecommerce, and interactive frontend projects.",
+      "Work mainly with TypeScript, React, JavaScript, Java, Python, HTML, CSS, and Web3 concepts.",
     ],
   },
 ]
@@ -107,12 +101,12 @@ export interface EducationItem {
 }
 
 export const education: EducationItem = {
-  school: "State University",
-  degree: "B.Sc. — Computer Science",
-  period: "2018 – 2022",
+  school: "Open Learning",
+  degree: "Bitcoin fundamentals, software development, blockchain, and web engineering",
+  period: "2025 – Present",
 }
 
 export const teaching: string[] = [
-  "Ran a weekend study group on data structures for ~15 local students.",
-  "Guest-lectured an intro-to-web-dev class at my alma mater.",
+  "Share notes, demos, and project learnings through public GitHub repositories.",
+  "Documenting Bitcoin, interview-prep, and blockchain learning through hands-on builds.",
 ]

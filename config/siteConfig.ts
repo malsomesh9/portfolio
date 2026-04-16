@@ -35,16 +35,19 @@ export interface Personal {
 export interface Social {
   github: string
   twitter: string
+  linkedin: string
   /** Medium, Hashnode, personal blog, etc. */
   blog: string
   /** Bare GitHub username used in labels + API calls. */
   githubUsername: string
   /** Twitter/X handle, no @. */
   twitterHandle: string
+  /** LinkedIn profile slug, shown in contact labels. */
+  linkedinHandle: string
 }
 
 export interface ContactRow {
-  icon: "mail" | "calendar" | "twitter" | "github"
+  icon: "mail" | "calendar" | "twitter" | "github" | "linkedin"
   href: string
   label: string
   /** Short monospaced value shown on the right of each row. */
@@ -83,47 +86,50 @@ export interface SiteConfig {
 
 export const siteConfig: SiteConfig = {
   personal: {
-    firstName: "Jane",
-    lastName: "Developer",
-    fullName: "Jane Developer",
-    initials: "JD",
-    role: "Software Engineer",
-    shortRole: "Full-Stack Software Engineer",
+    firstName: "Somesh",
+    lastName: "Mal",
+    fullName: "Somesh Mal",
+    initials: "SM",
+    role: "Blockchain & Full-Stack Developer",
+    shortRole: "Bitcoin, Blockchain, and Full-Stack Developer",
     tagline:
-      "A short, opinionated sentence about what you build and why it matters. Keep it two sentences at most — this is the first thing visitors read.",
-    location: "Earth",
-    age: 20,
-    avatar: "/avatar.svg",
-    username: "janedeveloper",
+      "I build web apps, AI interview tools, and blockchain experiments while learning Bitcoin fundamentals in public.",
+    location: "India",
+    age: "Learning",
+    avatar: "/avatar.png",
+    username: "malsomesh9",
   },
 
   social: {
-    github: "https://github.com/janedeveloper",
-    twitter: "https://x.com/janedeveloper",
-    blog: "https://example.com/blog",
-    githubUsername: "janedeveloper",
-    twitterHandle: "janedeveloper",
+    github: "https://github.com/malsomesh9",
+    twitter: "https://x.com/Somesh215714770",
+    linkedin: "https://www.linkedin.com/in/somesh-mal-5940b6301",
+    blog: "",
+    githubUsername: "malsomesh9",
+    twitterHandle: "Somesh215714770",
+    linkedinHandle: "somesh-mal-5940b6301",
   },
 
   contact: {
-    email: "hello@example.com",
-    calendar: "https://cal.com/janedeveloper",
+    email: "malsomesh9@gmail.com",
+    calendar: "mailto:malsomesh9@gmail.com",
     heading: "Let's Connect",
-    subheading: "Open to collaborations, freelance work, or just a conversation.",
+    subheading: "Open to Bitcoin and blockchain open-source collaboration, internships, freelance work, and ambitious build ideas.",
     rows: [
-      { icon: "mail",     href: "mailto:hello@example.com",             label: "Email",           mono: "hello@example.com" },
-      { icon: "calendar", href: "https://cal.com/janedeveloper",         label: "Schedule a call", mono: "cal.com/janedeveloper" },
-      { icon: "twitter",  href: "https://x.com/janedeveloper",           label: "X / Twitter",     mono: "@janedeveloper" },
-      { icon: "github",   href: "https://github.com/janedeveloper",      label: "GitHub",          mono: "janedeveloper" },
+      { icon: "mail",     href: "mailto:malsomesh9@gmail.com",           label: "Email",           mono: "malsomesh9@gmail.com" },
+      { icon: "calendar", href: "mailto:malsomesh9@gmail.com",           label: "Start a project", mono: "email me" },
+      { icon: "twitter",  href: "https://x.com/Somesh215714770",         label: "X / Twitter",     mono: "@Somesh215714770" },
+      { icon: "linkedin", href: "https://www.linkedin.com/in/somesh-mal-5940b6301", label: "LinkedIn", mono: "somesh-mal" },
+      { icon: "github",   href: "https://github.com/malsomesh9",         label: "GitHub",          mono: "malsomesh9" },
     ],
   },
 
   seo: {
-    title: "Jane Developer — Portfolio",
-    description: "Personal portfolio and writing by Jane Developer.",
+    title: "Somesh Mal — Portfolio",
+    description: "Bitcoin, blockchain, full-stack projects, writing, and contact details for Somesh Mal.",
   },
 
-  resumeLink: "https://example.com/resume",
+  resumeLink: "mailto:malsomesh9@gmail.com?subject=Resume%20request",
 
   features: {
     konami: false,

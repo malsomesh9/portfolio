@@ -1,7 +1,7 @@
 "use client"
 
 import Image from 'next/image'
-import { Twitter, Github, BookOpen } from 'lucide-react'
+import { Twitter, Github, Linkedin, BookOpen } from 'lucide-react'
 // Text + social links come from /config/siteConfig.ts.
 import { siteConfig } from '@/config/siteConfig'
 
@@ -57,8 +57,9 @@ export default function Hero({ compact = false }: { compact?: boolean }) {
           {[
             { href: social.twitter, icon: <Twitter size={15} />, label: "X" },
             { href: social.github,  icon: <Github size={15} />,  label: "GitHub" },
+            { href: social.linkedin, icon: <Linkedin size={15} />, label: "LinkedIn" },
             { href: social.blog,    icon: <BookOpen size={15} />, label: "Blog" },
-          ].map(({ href, icon, label }) => (
+          ].filter(({ href }) => href).map(({ href, icon, label }) => (
             <a
               key={label}
               href={href}

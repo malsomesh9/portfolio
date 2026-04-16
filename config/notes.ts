@@ -18,11 +18,15 @@ export interface NoteItem {
 
 export const notes: NoteItem[] = [
   {
-    date: "Jan 2026",
-    body: `Delete this note and write your own.
+    date: "Apr 2026",
+    body: `Currently working through Bitcoin fundamentals: UTXOs, mempool behavior, mining, consensus, and how the pieces fit together in real software.
 
-Notes are for raw, unpolished thoughts — the kind you'd write in
-a pocket notebook. Not blog posts. Not marketing copy. Just things
-you want to remember.`,
+The goal is to become useful in open-source Bitcoin work, not just collect buzzwords.`,
+  },
+  {
+    date: "Apr 2026",
+    body: `This portfolio is becoming a public workspace for the projects I am building and the ecosystems I am learning.
+
+Right now the thread running through everything is simple: build useful web apps, understand blockchain systems by touching real code, and keep shipping small, honest projects.`,
   },
 ]

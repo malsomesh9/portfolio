@@ -5,13 +5,22 @@ import { motion, useDragControls } from "framer-motion"
 
 export default function VisitorWidget() {
   const [count, setCount] = useState<number | null>(null)
+  const [isLocalFallback, setIsLocalFallback] = useState(false)
   const dragControls = useDragControls()
 
   useEffect(() => {
     fetch("/api/views")
       .then((r) => r.json())
-      .then((d) => { if (d.count !== null) setCount(d.count) })
-      .catch(() => {})
+      .then((d) => {
+        if (d.count !== null) {
+          setCount(d.count)
+          setIsLocalFallback(Boolean(d.local))
+        }
+      })
+      .catch(() => {
+        setCount(1)
+        setIsLocalFallback(true)
+      })
   }, [])
 
   return (
@@ -36,7 +45,7 @@ export default function VisitorWidget() {
           {count !== null ? count.toLocaleString() : "—"}
         </p>
         <p className="font-mono text-[9px] mt-1.5" style={{ color: "var(--text-muted)" }}>
-          total visits
+          {isLocalFallback ? "local preview" : "total visits"}
         </p>
       </div>
     </motion.div>

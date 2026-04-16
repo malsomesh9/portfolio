@@ -10,12 +10,13 @@ const LS_KEY = "portfolio-theme"
 const DEFAULT_THEME: ThemeKey = "midnight"
 
 function applyTheme(theme: ThemeKey) {
+  if (typeof window === "undefined") return
   if (theme === DEFAULT_THEME) {
     delete document.documentElement.dataset.theme
   } else {
     document.documentElement.dataset.theme = theme
   }
-  try { localStorage.setItem(LS_KEY, theme) } catch {}
+  try { window.localStorage?.setItem(LS_KEY, theme) } catch {}
 }
 
 export default function ThemeWidget() {
@@ -25,7 +26,7 @@ export default function ThemeWidget() {
 
   useEffect(() => {
     try {
-      const saved = localStorage.getItem(LS_KEY) as ThemeKey | null
+      const saved = window.localStorage?.getItem(LS_KEY) as ThemeKey | null
       if (saved && themes.some((t) => t.key === saved)) {
         setActive(saved)
         applyTheme(saved)

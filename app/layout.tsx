@@ -8,6 +8,7 @@ import { Analytics } from "@vercel/analytics/react"
 import { siteConfig } from '@/config/siteConfig'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3001"),
   title: siteConfig.seo.title,
   description: siteConfig.seo.description,
 }

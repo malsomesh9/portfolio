@@ -10,11 +10,11 @@
 
 export const quotes: string[] = [
   "Ship, then refine.",
-  "Boring technology wins.",
+  "Read the source.",
+  "Break things, then understand them.",
   "If it's worth doing, it's worth doing badly at first.",
   "Simple is hard. Simple is worth it.",
   "Small, honest progress beats heroic bursts.",
-  "Read the source.",
-  "The best code is the code you didn't write.",
-  "Measure twice, cut once.",
+  "Learn in public.",
+  "Build the thing you wish existed.",
 ]

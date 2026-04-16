@@ -9,7 +9,7 @@ export async function GET() {
   const token = process.env.UPSTASH_REDIS_REST_TOKEN
 
   if (!url || !token) {
-    return NextResponse.json({ count: null })
+    return NextResponse.json({ count: 1, local: true })
   }
 
   try {

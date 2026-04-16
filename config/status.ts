@@ -23,10 +23,11 @@ export interface StatusConfig {
 
 export const status: StatusConfig = {
   available: true,
-  label: "Open to work",
+  label: "Open to Bitcoin OSS",
   currently: [
-    { label: "Building", value: "Something you're excited about" },
-    { label: "Reading",  value: "A book that's changed how you think" },
-    { label: "Writing",  value: "Your next blog post" },
+    { label: "Building", value: "AI, crypto, and Web3 projects" },
+    { label: "Learning", value: "UTXO, mempool, mining, consensus" },
+    { label: "Prep",     value: "Summer of Bitcoin" },
+    { label: "Contact",  value: "malsomesh9@gmail.com" },
   ],
 }

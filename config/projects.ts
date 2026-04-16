@@ -28,33 +28,37 @@ export interface ProjectsConfig {
 export const projects: ProjectsConfig = {
   personal: [
     {
-      title: "Example Project",
-      description: "One-sentence description of what you built and why it matters.",
-      tech: ["TypeScript", "Next.js", "PostgreSQL"],
-      stars: 42,
-      link: "https://github.com/janedeveloper/example-project",
+      title: "PlacementPanic",
+      description: "AI mock interview practice platform for CS students with feedback workflows for reducing interview anxiety.",
+      tech: ["TypeScript", "AI", "Web App"],
+      link: "https://github.com/malsomesh9/PlacementPanic",
     },
     {
-      title: "Another Project",
-      description: "A second example. Keep each description tight — two lines max reads best.",
-      tech: ["Go", "Redis"],
-      link: "https://github.com/janedeveloper/another-project",
+      title: "Dappazon",
+      description: "Amazon-inspired ecommerce clone integrated with blockchain interactions.",
+      tech: ["Blockchain", "Web3", "Ecommerce"],
+      link: "https://github.com/malsomesh9/Dappazon",
     },
     {
-      title: "Paused Experiment",
-      description: "A project you started but haven't touched in a while — mark it with a status.",
-      tech: ["Rust"],
-      status: "Paused",
-      link: "https://github.com/janedeveloper/experiment",
+      title: "CoinPulse",
+      description: "Crypto-focused dashboard experiment for tracking market movement and presenting coin data cleanly.",
+      tech: ["CSS", "JavaScript", "Crypto"],
+      link: "https://github.com/malsomesh9/CoinPulse",
+    },
+    {
+      title: "Drum Kit",
+      description: "Interactive browser-based drum kit built while sharpening DOM, event, and audio fundamentals.",
+      tech: ["HTML", "CSS", "JavaScript"],
+      link: "https://github.com/malsomesh9/Drum-Kit",
     },
   ],
 
   client: [
     {
-      title: "Client Work Sample",
-      description: "Replace with a short, neutral description of client work you want to show off.",
-      tech: ["React", "TailwindCSS"],
-      link: "https://example.com",
+      title: "Bitshala Website V2",
+      description: "Contributed to the Bitshala website codebase built with Astro and Tailwind.",
+      tech: ["Astro", "TailwindCSS", "Web"],
+      link: "https://github.com/malsomesh9/website-v2",
     },
   ],
 }
@@ -67,11 +71,15 @@ export interface ResumeProjectItem {
 
 export const resumeProjects: ResumeProjectItem[] = [
   {
-    name: "Example Project",
-    desc: "Slightly longer description suitable for a résumé — focus on outcomes, scale, and the specific technologies involved.",
+    name: "PlacementPanic",
+    desc: "AI mock interview practice platform for CS students, focused on structured practice, feedback, and interview confidence.",
   },
   {
-    name: "Another Project",
-    desc: "Second résumé-worthy project. Two lines is plenty.",
+    name: "Dappazon",
+    desc: "Amazon-inspired blockchain ecommerce clone exploring Web3 application patterns.",
+  },
+  {
+    name: "CoinPulse",
+    desc: "Crypto dashboard project for presenting market data in a focused, approachable interface.",
   },
 ]

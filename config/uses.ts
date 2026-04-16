@@ -24,17 +24,15 @@ export const uses: UseGroup[] = [
   {
     category: "Hardware",
     items: [
-      { name: "MacBook Pro", note: "primary machine" },
-      { name: "External 4K Monitor" },
-      { name: "Mechanical Keyboard" },
-      { name: "Noise-cancelling Headphones" },
+      { name: "Laptop", note: "daily build machine" },
+      { name: "Phone", note: "testing mobile flows" },
+      { name: "Headphones", note: "focus mode" },
     ],
   },
   {
     category: "Editor",
     items: [
       { name: "VS Code", note: "daily driver" },
-      { name: "Neovim", note: "when I want a distraction" },
     ],
   },
   {
@@ -47,19 +45,19 @@ export const uses: UseGroup[] = [
   {
     category: "Tools",
     items: [
-      { name: "Raycast", note: "launcher" },
-      { name: "Linear", note: "project tracking" },
-      { name: "Notion", note: "docs" },
-      { name: "Figma", note: "UI work" },
+      { name: "GitHub", note: "code and learning log" },
+      { name: "Vercel", note: "deploys" },
+      { name: "Figma", note: "UI experiments" },
     ],
   },
   {
     category: "Stack defaults",
     items: [
+      { name: "JavaScript" },
       { name: "TypeScript" },
-      { name: "Next.js", note: "web" },
-      { name: "PostgreSQL", note: "data" },
-      { name: "Vercel", note: "deploy" },
+      { name: "React", note: "web and mobile" },
+      { name: "Next.js", note: "web apps" },
+      { name: "Python", note: "scripts and learning" },
     ],
   },
 ]

@@ -1,7 +1,7 @@
-# macOS Portfolio
+# Somesh Mal Portfolio
 
-A developer portfolio that looks and feels like a macOS desktop.
-Draggable windows, a live dock, a working terminal, and an MDX blog — built as a template you can fork in ten minutes.
+A macOS-style developer portfolio for Somesh Mal.
+It presents my Bitcoin learning, blockchain experiments, full-stack projects, writing, contact links, and résumé in an interactive desktop UI.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](#license)
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org)
@@ -11,19 +11,11 @@ Draggable windows, a live dock, a working terminal, and an MDX blog — built as
 
 ---
 
-## Demo
-
-**Live demo:** [your-deployment-url.vercel.app](https://your-deployment-url.vercel.app) _(replace this)_
-
-_Drop a screenshot or GIF here (`public/preview.png`) to give visitors a first impression._
-
----
-
 ## Features
 
 - **macOS-style desktop** — draggable, focus-aware windows with a dock and menu bar
 - **Interactive terminal** with a virtual filesystem: `ls`, `cat`, `cd`, `whoami`, `neofetch`, tab completion, history
-- **MDX-powered blog** — drop `.mdx` files into `/content/blog` and they appear automatically
+- **MDX-powered blog** — Bitcoin notes, project updates, and learning logs live in `/content/blog`
 - **Themeable** — four built-in palettes driven by CSS variables, switchable from a desktop widget
 - **Live widgets** — quote rotator, reading list, GitHub contributions heatmap, Spotify now-playing, visitor counter
 - **Mobile fallback** — a clean, scrollable layout on phones and small tablets
@@ -53,14 +45,10 @@ _Drop a screenshot or GIF here (`public/preview.png`) to give visitors a first i
 Requires **Node 20+**. pnpm is recommended but npm / yarn / bun all work.
 
 ```bash
-# 1. Clone
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
-
-# 2. Install
+# 1. Install
 pnpm install
 
-# 3. Run
+# 2. Run
 pnpm dev
 ```
 
@@ -70,13 +58,13 @@ No environment variables are required for the site to run. Every optional integr
 
 ---
 
-## Customization
+## Content
 
-Everything you edit lives in two folders: `/config` (text + data) and `/content/blog` (MDX posts).
+Most portfolio content lives in two folders: `/config` for structured data and `/content/blog` for MDX posts.
 
 ### 1. Identity — `config/siteConfig.ts`
 
-Start here. Your name, role, tagline, social links, contact info, and SEO metadata.
+Name, role, tagline, social links, contact info, and SEO metadata.
 
 ### 2. Data files
 
@@ -114,7 +102,7 @@ Posts appear automatically at `/blog` and in the Blogs window, sorted newest-fir
 
 ### 4. Avatar
 
-Replace `public/avatar.svg` with your own image (any format Next.js supports) and update `siteConfig.personal.avatar` if you change the filename.
+The current avatar is `public/avatar.png`; update `siteConfig.personal.avatar` if the filename changes.
 
 ### 5. Optional integrations
 
@@ -198,9 +186,12 @@ portfolio/
 
 ---
 
-## Contributing
+## Contact
 
-Issues and PRs welcome. If you build something interesting on top of this template, open an issue — I'd love to link it.
+- Email: [malsomesh9@gmail.com](mailto:malsomesh9@gmail.com)
+- GitHub: [github.com/malsomesh9](https://github.com/malsomesh9)
+- X: [@Somesh215714770](https://x.com/Somesh215714770)
+- LinkedIn: [somesh-mal-5940b6301](https://www.linkedin.com/in/somesh-mal-5940b6301)
 
 ---
 

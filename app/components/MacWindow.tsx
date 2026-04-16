@@ -48,7 +48,7 @@ export default function MacWindow({
   useEffect(() => {
     if (!posKey) return
     try {
-      const raw = localStorage.getItem(posKey)
+      const raw = window.localStorage?.getItem(posKey)
       if (raw) savedOffset.current = JSON.parse(raw)
     } catch {}
   }, [posKey])
@@ -98,7 +98,7 @@ export default function MacWindow({
           onDragEnd={(_, info) => {
             if (!posKey) return
             savedOffset.current = { x: info.offset.x + savedOffset.current.x, y: info.offset.y + savedOffset.current.y }
-            try { localStorage.setItem(posKey, JSON.stringify(savedOffset.current)) } catch {}
+            try { window.localStorage?.setItem(posKey, JSON.stringify(savedOffset.current)) } catch {}
           }}
         >
           <div

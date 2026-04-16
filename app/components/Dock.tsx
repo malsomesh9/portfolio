@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react"
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from "framer-motion"
-import { Github } from "lucide-react"
+import { Github, Linkedin } from "lucide-react"
 import { siteConfig } from "@/config/siteConfig"
 import { windows } from "@/config/windows"
 
@@ -28,6 +28,7 @@ const dockApps: DockItem[] = windows.map((w) => ({
 const dockLinks: DockItem[] = [
   { kind: "link", id: "github",  label: "GitHub", icon: <Github size={20} strokeWidth={1.5} aria-hidden="true" />, url: siteConfig.social.github },
   { kind: "link", id: "twitter", label: "X",      icon: <XIcon size={18} />,                                        url: siteConfig.social.twitter },
+  { kind: "link", id: "linkedin", label: "LinkedIn", icon: <Linkedin size={19} strokeWidth={1.5} aria-hidden="true" />, url: siteConfig.social.linkedin },
 ]
 
 function DockIcon({
