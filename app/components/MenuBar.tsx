@@ -19,6 +19,8 @@ export default function MenuBar({ focusedApp }: { focusedApp: string | null }) {
   }, [])
 
   useEffect(() => {
+    if (process.env.NEXT_PUBLIC_STATIC_EXPORT === "true") return
+
     fetch("/api/views")
       .then((r) => r.json())
       .then((d) => { if (d.count !== null) setVisits(d.count) })

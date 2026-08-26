@@ -30,7 +30,12 @@ export default function GitHubHeatmap() {
   const dragControls = useDragControls()
 
   useEffect(() => {
-    fetch("/api/github")
+    const endpoint =
+      process.env.NEXT_PUBLIC_STATIC_EXPORT === "true"
+        ? `https://github-contributions-api.jogruber.de/v4/${siteConfig.social.githubUsername}?y=last`
+        : "/api/github"
+
+    fetch(endpoint)
       .then((r) => r.json())
       .then((d) => {
         setContributions(d.contributions ?? [])

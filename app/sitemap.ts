@@ -8,6 +8,8 @@ import { getAllPosts } from "@/lib/posts"
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
 
+export const dynamic = "force-static"
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts().map((post) => ({
     url: `${BASE_URL}/blog/${post.slug}`,

@@ -3,6 +3,8 @@
 A macOS-style developer portfolio for Somesh Mal.
 It presents my Bitcoin learning, blockchain experiments, full-stack projects, writing, contact links, and résumé in an interactive desktop UI.
 
+[Live site](https://malsomesh9.github.io/portfolio/)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](#license)
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org)
 [![React 19](https://img.shields.io/badge/React-19-black?logo=react)](https://react.dev)

@@ -9,6 +9,12 @@ export default function VisitorWidget() {
   const dragControls = useDragControls()
 
   useEffect(() => {
+    if (process.env.NEXT_PUBLIC_STATIC_EXPORT === "true") {
+      setCount(1)
+      setIsLocalFallback(true)
+      return
+    }
+
     fetch("/api/views")
       .then((r) => r.json())
       .then((d) => {

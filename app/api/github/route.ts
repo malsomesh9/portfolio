@@ -3,6 +3,7 @@ import { NextResponse } from "next/server"
 import { siteConfig } from "@/config/siteConfig"
 
 export const revalidate = 21600 // 6-hour cache
+export const dynamic = "force-static"
 
 export async function GET() {
   try {

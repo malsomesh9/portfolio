@@ -10,6 +10,7 @@ import { siteConfig } from "@/config/siteConfig"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 export const alt = siteConfig.seo.title
+export const dynamic = "force-static"
 
 export default function OpengraphImage() {
   return new ImageResponse(

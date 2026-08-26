@@ -39,6 +39,11 @@ export default function NowPlaying() {
   const dragControls = useDragControls()
 
   useEffect(() => {
+    if (process.env.NEXT_PUBLIC_STATIC_EXPORT === "true") {
+      setData({ isPlaying: false, configured: false })
+      return
+    }
+
     const fetch_ = () =>
       fetch("/api/spotify").then((r) => r.json()).then(setData).catch(() => {})
     fetch_()

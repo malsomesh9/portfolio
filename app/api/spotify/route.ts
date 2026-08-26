@@ -7,6 +7,8 @@ const REFRESH_TOKEN = process.env.SPOTIFY_REFRESH_TOKEN
 const TOKEN_ENDPOINT = "https://accounts.spotify.com/api/token"
 const NOW_PLAYING_ENDPOINT = "https://api.spotify.com/v1/me/player/currently-playing"
 
+export const dynamic = "force-static"
+
 async function getAccessToken(): Promise<string | null> {
   if (!CLIENT_ID || !CLIENT_SECRET || !REFRESH_TOKEN) return null
 
