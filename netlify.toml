@@ -1,0 +1,45 @@
+[build]
+  command = "STATIC_EXPORT=true pnpm build"
+  publish = "out"
+
+[[redirects]]
+  from = "https://onyx.somesh.tech/*"
+  to = "https://onyx.ansht.tech/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://slipstream.somesh.tech/*"
+  to = "https://slipstream.ansht.tech/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://flappy-bird.somesh.tech/*"
+  to = "https://flappy-bird-sol.vercel.app/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://marketplace.somesh.tech/*"
+  to = "https://kumele.ansht.workers.dev/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://routex.somesh.tech/*"
+  to = "https://routex-frontend-rust.vercel.app/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://sketch-flow.somesh.tech/*"
+  to = "https://excalidraw.ansht.tech/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://medium.somesh.tech/*"
+  to = "https://medium-frontend-two.vercel.app/:splat"
+  status = 200
+  force = true
